@@ -1,1 +1,1 @@
-Welcome to the GithubTestRepo wiki!
+Welcome to the GithubTestRepo WebPage.
